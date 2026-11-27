@@ -1,0 +1,2 @@
+# GH_displacement_simulation_software
+GH位移仿真软件，《氧气泡生长动力学机理及影响因素研究_刘林林》的配套计算软件
