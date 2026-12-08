@@ -93,14 +93,7 @@ nuitka --standalone --output-filename=GH位移仿真.exe --windows-icon-from-ico
 - 程序编译工具：Nuitka
 - 代码编码格式：UTF-8
 
-### 6.2 开发的硬件环境(本电脑)
-
-- 处理器：intel 13代i7-13700H
-- 内存：三星 32G LPDDR5 5200MHz (4G x 8)
-- 显卡：lntel(R)Iris(R)Xe Graphics (128MB/联想)
-- 磁盘：Micron MTFDKBA512TFH (512GB)
-
-### 6.3 运行环境
+### 6.2 运行环境
 
 本软件最终通过 Nuitka 编译为独立可执行程序，用户无需安装 Python 与相关依赖库，普通电脑即可直接运行，运行配置要求如下：
 - 操作系统：Windows 10 / Windows 11（64位）

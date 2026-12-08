@@ -95,14 +95,7 @@ This project is developed in Python and uses mature, stable third-party librarie
 - Build tool: Nuitka
 - Source encoding: UTF-8
 
-### 6.2 Hardware Environment (This PC)
-
-- CPU: Intel 13th Gen Core i7-13700H
-- Memory: Samsung 32 GB LPDDR5 5200 MHz (4 GB × 8)
-- GPU: Intel(R) Iris(R) Xe Graphics (128 MB / Lenovo)
-- Storage: Micron MTFDKBA512TFH (512 GB)
-
-### 6.3 Runtime Environment
+### 6.2 Runtime Environment
 
 The software is ultimately compiled by Nuitka into a standalone executable, so users do not need to install Python or any dependencies — it runs directly on an ordinary PC. The runtime requirements are as follows:
 
